@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kailasha - Premium Bus Travels</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8FAF8;
+        }
+        .bg-mountain {
+            clip-path: polygon(15% 0, 100% 0, 100% 100%, 0 100%);
+        }
+    </style>
+</head>
+<body class="bg-[#F8FAF8] text-gray-800 min-h-screen relative flex flex-col justify-between">
+
+    <!-- Right Side Mountain Visual -->
+    <div class="absolute top-0 right-0 w-full lg:w-[45%] h-full z-0 pointer-events-none opacity-20 lg:opacity-90 overflow-hidden">
+        <div class="hidden lg:block absolute inset-0 bg-mountain w-full h-full">
+            <!-- Fade gradient to blend the edge of the image -->
+            <div class="absolute inset-0 bg-gradient-to-r from-[#F8FAF8] via-[#F8FAF8]/50 to-transparent z-10 w-32 -left-2"></div>
+            <img src="bus.jpg.jpg" alt="Kailasha Bus" class="w-full h-full object-cover">
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="relative z-10 max-w-7xl w-full mx-auto px-6 md:px-12 flex-1 flex flex-col justify-between py-6">
+        
+        <!-- Navigation -->
+        <nav class="flex justify-between items-center pb-6">
+            
+            <!-- Grouped Logo and Links firmly to the left -->
+            <div class="flex items-center gap-10 lg:gap-16">
+                <!-- Logo -->
+                <div class="flex items-center gap-2">
+                    <svg class="w-6 h-6 text-green-700" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L2 22h20L12 2zm0 4.5l6.5 13h-13L12 6.5z"/></svg>
+                    <a href="index.html" class="text-xl font-bold tracking-tight text-gray-900">Kailasha</a>
+                </div>
+
+                <!-- Nav Links -->
+                <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-500">
+                    <a href="index.html" class="text-gray-900 border-b-2 border-green-700 pb-1">Home</a>
+                    <a href="destinations.html" class="hover:text-gray-900 transition">Destinations</a>
+                    <a href="#" class="hover:text-gray-900 transition">Fleet</a>
+                    <a href="#" class="hover:text-gray-900 transition">About</a>
+                </div>
+            </div>
+
+            <!-- Action Button -->
+            <!-- Added onclick="sendDataToBackend()" to trigger your JavaScript -->
+<button onclick="sendDataToBackend()" class="bg-[#1B3B2A] text-white px-5 py-2.5 rounded-full text-xs md:text-sm font-medium flex items-center gap-2 hover:bg-green-800 transition shadow-sm z-20">
+    Book Ticket 
+    <span class="bg-white text-green-800 rounded-full w-4 h-4 flex items-center justify-center text-[10px]">🚎</span>
+</button>
+        </nav>
+
+        <!-- Hero Section -->
+        <main class="my-auto py-8">
+            <!-- Constrained exactly to the left 50% so it doesn't touch the image -->
+            <div class="w-full lg:w-[50%] pr-4">
+                <div class="inline-flex items-center gap-2 bg-[#EEF5F0] border border-green-100 text-green-800 px-3 py-1 rounded-full text-xs font-semibold mb-4">
+                    <span>🎫</span> Next departure: Delhi to Manali 9:30 PM
+                </div>
+
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight tracking-tight">
+                    Journey to the peaks, <br>
+                    <span class="text-[#55915F]">seamlessly.</span>
+                </h1>
+                
+                <p class="mt-4 text-gray-600 text-sm md:text-base max-w-md leading-relaxed">
+                    Kailasha provides comfortable, reliable sleeper and Volvo bus rides connecting Delhi to Shimla, Manali, and beyond.
+                </p>
+                
+                <div class="mt-6 flex flex-wrap items-center gap-3">
+                    <a href="destinations.html" class="bg-[#1B3B2A] text-white px-6 py-3 rounded-full text-xs md:text-sm font-medium flex items-center gap-2 hover:bg-green-800 transition shadow-md">
+                        Start Your Journey 
+                        <span class="bg-white text-green-800 rounded-full w-4 h-4 flex items-center justify-center text-[10px]">→</span>
+                    </a>
+                    <a href="destinations.html" class="bg-white text-gray-700 border border-gray-200 px-6 py-3 rounded-full text-xs md:text-sm font-medium flex items-center gap-2 hover:bg-gray-50 transition shadow-sm">
+                        <span class="text-green-700">▶</span> View Routes
+                    </a>
+                </div>
+            </div>
+
+            <!-- Stats Bar (Also constrained left) -->
+            <div class="mt-8 bg-white/95 backdrop-blur rounded-2xl shadow-lg border border-gray-100 p-5 grid grid-cols-3 gap-4 max-w-lg z-20 relative">
+                <div class="border-r border-gray-100 pr-2">
+                    <h3 class="text-xl md:text-2xl font-extrabold text-gray-900">50+</h3>
+                    <p class="text-[11px] font-medium text-gray-500">Daily Buses</p>
+                </div>
+                <div class="border-r border-gray-100 pr-2">
+                    <h3 class="text-xl md:text-2xl font-extrabold text-gray-900">15+</h3>
+                    <p class="text-[11px] font-medium text-gray-500">Hill Stations</p>
+                </div>
+                <div>
+                    <h3 class="text-xl md:text-2xl font-extrabold text-gray-900">10k+</h3>
+                    <p class="text-[11px] font-medium text-gray-500">Happy Travelers</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Partner Logos Footer -->
+        <!-- Constrained to left side and aligned start -->
+        <footer class="pt-6 pb-2 border-t border-gray-200/60 w-full lg:w-[50%]">
+            <p class="text-[10px] font-semibold text-gray-400 mb-3 tracking-widest uppercase text-left">Official Booking Partners</p>
+            <div class="flex flex-wrap gap-8 text-gray-500 font-bold text-sm md:text-base opacity-75 items-center justify-start">
+                <span>redBus</span>
+                <span>Paytm</span>
+                <span>MakeMyTrip</span>
+                <span>Goibibo</span>
+            </div>
+      <!-- Your Partner Logos Footer is above here -->
+       
+    </div> <!-- End of Main Container -->
+
+    <!-- PASTE YOUR JAVASCRIPT HERE -->
+    <script>
+        let busData = [
+          { seat: 1, available: true, price: 1200 },
+          { seat: 2, available: true, price: 1200 }
+        ];
+
+        function selectSeat(targetSeat) {
+            for (let i = 0; i < busData.length; i++) {
+                if (busData[i].seat === targetSeat) {
+                    busData[i].available = false; 
+                }
+            }
+            console.log("Updated Bus Data:", busData); 
+        }
+
+        function sendDataToBackend() {
+            fetch('http://localhost:3000/api/update-seats', {
+                method: 'POST', 
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ updatedSeats: busData }) 
+            })
+            .then(response => response.json())
+            .then(result => {
+                console.log("Backend says:", result);
+            });
+        }
+    </script>
+</body>
+</html>
